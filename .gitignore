@@ -1,0 +1,6 @@
+fastovets/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+students.json
